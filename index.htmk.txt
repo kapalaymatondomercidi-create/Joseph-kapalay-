@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joseph Kapalay – Business</title>
+  <style>
+    :root {
+      --red: #d60000;
+      --light: #ffffff;
+      --dark: #1a1a1a;
+      --gray: #f4f4f4;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--light);
+      color: var(--dark);
+    }
+
+    header {
+      background: var(--red);
+      color: white;
+      padding: 24px 16px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    header p {
+      margin-top: 8px;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 24px 16px;
+    }
+
+    .card {
+      background: var(--gray);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      color: var(--red);
+      margin-top: 0;
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 18px;
+      background: var(--red);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 13px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Joseph Kapalay</h1>
+    <p>Solutions business modernes et efficaces</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>À propos</h2>
+      <p>
+        Je suis Joseph Kapalay, orienté vers le business et les solutions
+        pratiques. Mon objectif est de créer de la valeur, développer des
+        projets solides et proposer des services fiables.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Services</h2>
+      <p>
+        • Accompagnement business<br>
+        • Développement de projets<br>
+        • Stratégie et organisation<br>
+        • Solutions numériques
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>
+        Intéressé par une collaboration ou un projet ?
+        Contactez-moi directement.
+      </p>
+      <a href="mailto:contact@email.com" class="btn">Me contacter</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Joseph Kapalay – Tous droits réservés
+  </footer>
+
+</body>
+</html>
